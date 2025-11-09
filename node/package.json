@@ -8,6 +8,7 @@
     "build": "tsc",
     "start": "npm run build && node dist/runners/unifiedMain.js",
     "dev": "tsx src/runners/unifiedMain.ts",
+    "claude": "tsx src/runners/claudeCodeCLI.ts",
     "custom": "tsx src/runners/customCLI.ts",
     "enhanced": "tsx src/runners/enhancedMain.ts",
     "enhanced:verbose": "tsx src/runners/enhancedMain.ts --verbose",
